@@ -1,0 +1,54 @@
+{
+  "pose": "Warrior II",
+  "frames_analyzed": 8,
+  "frames_with_person": 7,
+  "representative_frame_index": 12,
+  "observations": {
+    "joint_angles_median_deg": {
+      "left_elbow": 171.0,
+      "right_elbow": 173.0,
+      "left_shoulder": 92.0,
+      "right_shoulder": 88.0,
+      "left_hip": 118.0,
+      "right_hip": 162.0,
+      "left_knee": 92.0,
+      "right_knee": 171.0,
+      "left_ankle": 98.0,
+      "right_ankle": 118.0
+    },
+    "torso_median": {
+      "tilt_from_vertical_deg": 6.0,
+      "shoulder_line_deg": 2.0,
+      "hip_line_deg": 3.0
+    },
+    "symmetry_median": {
+      "knee_angle_diff_deg": 79.0,
+      "elbow_angle_diff_deg": 2.0,
+      "shoulder_height_diff": 0.01,
+      "hip_height_diff": 0.02,
+      "wrist_height_diff": 0.03
+    },
+    "relative_positions": {
+      "front_leg_guess": "left",
+      "stance_width_normalized": 0.42,
+      "left_wrist_above_shoulder": false,
+      "right_wrist_above_shoulder": false
+    },
+    "summary": {
+      "front_leg_guess": "left",
+      "front_knee_angle_deg": 92.0,
+      "back_knee_angle_deg": 171.0,
+      "torso_tilt_from_vertical_deg": 6.0,
+      "left_elbow_angle_deg": 171.0,
+      "right_elbow_angle_deg": 173.0
+    },
+    "stability": {
+      "left_knee_angle_spread_deg": 8.0,
+      "right_knee_angle_spread_deg": 4.0,
+      "torso_tilt_spread_deg": 3.0
+    }
+  },
+  "notes": [
+    "Fixture used to test the measurements -> LLM stage independently."
+  ]
+}
